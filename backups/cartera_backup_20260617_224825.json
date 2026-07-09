@@ -1,0 +1,267 @@
+{
+  "cartera": [
+    {
+      "ticker": "META",
+      "acciones": 20.0,
+      "precio_compra": 589.2959999999999,
+      "fecha_compra": "2024-12-09",
+      "compras": [
+        {
+          "acciones": 5.0,
+          "precio": 607.99,
+          "fecha": "2026-06-05"
+        },
+        {
+          "acciones": 2.0,
+          "precio": 608.21,
+          "fecha": "2026-04-30"
+        },
+        {
+          "acciones": 3.0,
+          "precio": 546.06,
+          "fecha": "2026-03-26"
+        },
+        {
+          "acciones": 4.0,
+          "precio": 533.88,
+          "fecha": "2025-04-03"
+        },
+        {
+          "acciones": 3.0,
+          "precio": 643.3,
+          "fecha": "2025-03-06"
+        },
+        {
+          "acciones": 3.0,
+          "precio": 608.65,
+          "fecha": "2024-12-09"
+        }
+      ],
+      "dividendos_cobrados": [
+        "2024-12-16",
+        "2025-03-14",
+        "2025-06-16",
+        "2025-09-22",
+        "2025-12-15",
+        "2026-03-16",
+        "2026-06-15"
+      ],
+      "splits_aplicados": []
+    },
+    {
+      "ticker": "GOOG",
+      "acciones": 20.0,
+      "precio_compra": 167.20250000000001,
+      "fecha_compra": "2024-11-21",
+      "compras": [
+        {
+          "acciones": 10.0,
+          "precio": 153.48,
+          "fecha": "2025-03-31"
+        },
+        {
+          "acciones": 5.0,
+          "precio": 193.19,
+          "fecha": "2025-02-05"
+        },
+        {
+          "acciones": 5.0,
+          "precio": 168.66,
+          "fecha": "2024-11-21"
+        }
+      ],
+      "dividendos_cobrados": [
+        "2024-12-09",
+        "2025-03-10",
+        "2025-06-09",
+        "2025-09-08",
+        "2025-12-08",
+        "2026-03-09",
+        "2026-06-08"
+      ],
+      "splits_aplicados": []
+    },
+    {
+      "ticker": "ZEG.L",
+      "acciones": 100.0,
+      "precio_compra": 6.85,
+      "fecha_compra": "2025-03-20",
+      "compras": [
+        {
+          "acciones": 100.0,
+          "precio": 6.85,
+          "fecha": "2025-03-20"
+        }
+      ],
+      "dividendos_cobrados": [],
+      "splits_aplicados": [],
+      "divisa": "GBP"
+    }
+  ],
+  "efectivo": 102.20000000000002,
+  "operaciones": [
+    {
+      "timestamp": "2026-06-16T23:59:46.943841",
+      "tipo": "COMPRA",
+      "ticker": "META",
+      "acciones": 5.0,
+      "precio": 607.99,
+      "total": 3039.95,
+      "concepto": "Compra de 5.0 acciones a $607.99"
+    },
+    {
+      "timestamp": "2026-06-17T00:00:16.440427",
+      "tipo": "COMPRA",
+      "ticker": "META",
+      "acciones": 2.0,
+      "precio": 608.21,
+      "total": 1216.42,
+      "concepto": "Compra de 2.0 acciones a $608.21"
+    },
+    {
+      "timestamp": "2026-06-17T00:00:20.566492",
+      "tipo": "COMPRA",
+      "ticker": "META",
+      "acciones": 2.0,
+      "precio": 608.21,
+      "total": 1216.42,
+      "concepto": "Compra de 2.0 acciones a $608.21"
+    },
+    {
+      "timestamp": "2026-06-17T00:00:59.571699",
+      "tipo": "ELIMINAR",
+      "ticker": "META",
+      "acciones": 0,
+      "precio": 0,
+      "total": 0,
+      "concepto": "Eliminación manual de META"
+    },
+    {
+      "timestamp": "2026-06-17T00:01:34.846156",
+      "tipo": "COMPRA",
+      "ticker": "META",
+      "acciones": 5.0,
+      "precio": 607.99,
+      "total": 3039.95,
+      "concepto": "Compra de 5.0 acciones a $607.99"
+    },
+    {
+      "timestamp": "2026-06-17T00:01:51.763007",
+      "tipo": "COMPRA",
+      "ticker": "META",
+      "acciones": 2.0,
+      "precio": 608.21,
+      "total": 1216.42,
+      "concepto": "Compra de 2.0 acciones a $608.21"
+    },
+    {
+      "timestamp": "2026-06-17T00:02:21.049272",
+      "tipo": "COMPRA",
+      "ticker": "META",
+      "acciones": 3.0,
+      "precio": 546.06,
+      "total": 1638.1799999999998,
+      "concepto": "Compra de 3.0 acciones a $546.06"
+    },
+    {
+      "timestamp": "2026-06-17T00:02:47.451144",
+      "tipo": "COMPRA",
+      "ticker": "META",
+      "acciones": 4.0,
+      "precio": 533.88,
+      "total": 2135.52,
+      "concepto": "Compra de 4.0 acciones a $533.88"
+    },
+    {
+      "timestamp": "2026-06-17T00:03:14.159648",
+      "tipo": "COMPRA",
+      "ticker": "META",
+      "acciones": 3.0,
+      "precio": 643.3,
+      "total": 1929.8999999999999,
+      "concepto": "Compra de 3.0 acciones a $643.30"
+    },
+    {
+      "timestamp": "2026-06-17T00:03:46.389784",
+      "tipo": "COMPRA",
+      "ticker": "META",
+      "acciones": 3.0,
+      "precio": 608.65,
+      "total": 1825.9499999999998,
+      "concepto": "Compra de 3.0 acciones a $608.65"
+    },
+    {
+      "timestamp": "2026-06-17T00:07:02.312108",
+      "tipo": "COMPRA",
+      "ticker": "GOOG",
+      "acciones": 10.0,
+      "precio": 153.48,
+      "total": 1534.8,
+      "concepto": "Compra de 10.0 acciones a $153.48"
+    },
+    {
+      "timestamp": "2026-06-17T00:07:29.536148",
+      "tipo": "COMPRA",
+      "ticker": "GOOG",
+      "acciones": 5.0,
+      "precio": 193.19,
+      "total": 965.95,
+      "concepto": "Compra de 5.0 acciones a $193.19"
+    },
+    {
+      "timestamp": "2026-06-17T00:07:51.649212",
+      "tipo": "COMPRA",
+      "ticker": "GOOG",
+      "acciones": 5.0,
+      "precio": 168.66,
+      "total": 843.3,
+      "concepto": "Compra de 5.0 acciones a $168.66"
+    },
+    {
+      "timestamp": "2026-06-17T17:02:12.599278",
+      "tipo": "COMPRA",
+      "ticker": "ZEG.L",
+      "acciones": 100.0,
+      "precio": 6.85,
+      "total": 685.0,
+      "concepto": "Compra de 100.0 acciones a £6.85"
+    },
+    {
+      "timestamp": "2026-06-17T21:45:52.895806",
+      "tipo": "ELIMINAR",
+      "ticker": "ZEG.L",
+      "acciones": 0,
+      "precio": 0,
+      "total": 0,
+      "concepto": "Eliminación manual de ZEG.L"
+    },
+    {
+      "timestamp": "2026-06-17T21:47:52.287716",
+      "tipo": "COMPRA",
+      "ticker": "ZEG.L",
+      "acciones": 100.0,
+      "precio": 6.85,
+      "total": 685.0,
+      "concepto": "Compra de 100.0 acciones a £6.85"
+    },
+    {
+      "timestamp": "2026-06-17T22:46:54.915685",
+      "tipo": "ELIMINAR",
+      "ticker": "ZEG.L",
+      "acciones": 0,
+      "precio": 0,
+      "total": 0,
+      "concepto": "Eliminación manual de ZEG.L"
+    },
+    {
+      "timestamp": "2026-06-17T22:48:10.320498",
+      "tipo": "COMPRA",
+      "ticker": "ZEG.L",
+      "acciones": 100.0,
+      "precio": 6.85,
+      "total": 685.0,
+      "concepto": "Compra de 100.0 acciones a £6.85"
+    }
+  ],
+  "divisa_base": "EUR"
+}
